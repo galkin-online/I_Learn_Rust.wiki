@@ -1,4 +1,5 @@
-Задачи из [Timus Online Judge](https://acm.timus.ru/)  
+**Задачи из [Timus Online Judge](https://acm.timus.ru/)**  
+----  
 
 **toj-1293_enya** - Timus Online Judge [1293. Эния](https://acm.timus.ru/print.aspx?space=1&num=1293)
 

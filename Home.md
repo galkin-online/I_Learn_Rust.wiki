@@ -1,4 +1,5 @@
-## Welcome to the I_Learn_Rust wiki!  
+**Welcome to the I_Learn_Rust wiki!**  
+
 ### Итоги по источникам
 [[The Rust Programming Language|Rust_Language_Book]]  
 [[Rust By Example|Rust_by_Example]]  

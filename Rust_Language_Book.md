@@ -1,4 +1,5 @@
-Примеры из книги [The Rust Programming Language](https://doc.rust-lang.org/book/)  
+**Примеры из книги [The Rust Programming Language](https://doc.rust-lang.org/book/)**  
+----  
 
 **rlb-guessing_game** - игра в загадки из [второй главы книги "Язык программирования Rust"](https://doc.rust-lang.ru/book/ch02-00-guessing-game-tutorial.html)
 
