@@ -8,3 +8,6 @@
 **rbe-01_2_1_debug** - [1.2.1. Debug](https://doc.rust-lang.org/rust-by-example/hello/print/print_debug.html)  
 
 **rbe-01_2_2_display** - [1.2.2. Display](https://doc.rust-lang.org/rust-by-example/hello/print/print_display.html)   
+
+**01_2_2_1_testcase_list** - [1.2.2.1. Testcase: List](https://doc.rust-lang.org/rust-by-example/hello/print/print_display/testcase_list.html)  
+
